@@ -1,0 +1,17 @@
+Question,Metric,Result
+Q1,Cleaned delivered orders across all 16 weeks,"316,981"
+Q2,Highest net GMV city since launch,"Bengaluru — ₹32,123,771.74"
+Q3,Night order share since launch,16.89%
+Q4,Day AOV,₹575.30
+Q4,Night AOV,₹475.08
+Q5,Day on-time delivery,66.58%
+Q5,Night on-time delivery,80.31%
+Q6,Day contribution margin per order,₹97.17
+Q6,Night contribution margin per order,₹-22.78
+Q7,Worst city by Night margin per order,Hyderabad — ₹-53.96
+Q8,Night repeat rate,85.72%
+Q9,Day refund rate,1.81%
+Q9,Night refund rate,2.72%
+Q10,Duplicate rows removed,"3,702"
+Q11,Raw UTC timestamp rows,"102,224"
+Q12,Free-delivery lift in Night orders per assigned user,14.85%
